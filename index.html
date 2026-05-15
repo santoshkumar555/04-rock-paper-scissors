@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+        <title>Rock Paper Scissors</title>
+    </head>
+    <body>
+        <h2>Rock Paper Scissors</h2>
+        <p class="subtitle">First to 5 wins! 🏆</p>
+
+        <div class="game-box">
+            <div class="score-row">
+                <div class="score-card">
+                    <div class="score-label">You</div>
+                    <div class="score-number" id="playerScore">0</div>
+                </div>
+                <div class="score-card">
+                    <div class="score-label">Computer</div>
+                    <div class="score-number" id="computerScore">0</div>
+                </div>
+            </div>
+
+            <div class="choice-row">
+                Computer chose: <span id="computerChoice">?</span>
+            </div>
+
+            <div id="result">Make your move!</div>
+
+            <div class="btn-grid">
+                <button class="choice-btn" onclick="play('Rock')">
+                    ✊<span>Rock</span>
+                </button>
+                <button class="choice-btn" onclick="play('Paper')">
+                    ✋<span>Paper</span>
+                </button>
+                <button class="choice-btn" onclick="play('Scissors')">
+                    ✌️<span>Scissors</span>
+                </button>
+            </div>
+
+            <button class="reset-btn" onclick="resetGame()">
+                🔄 Reset Game
+            </button>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
